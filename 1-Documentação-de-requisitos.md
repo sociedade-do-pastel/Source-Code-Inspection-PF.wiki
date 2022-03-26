@@ -1,7 +1,8 @@
 # Ticket Machine
 ## 1. Engenharia de Requisitos
-As estações de trem freqüentemente fornecem máquinas de vender bilhetes que imprimem
-um bilhete quando um cliente insere a quantia correta para pagar a passagem. As
+As estações de trem frequentemente fornecem máquinas de vender bilhetes que imprimem
+um bilhete por vez, quando um cliente insere a quantia correta para pagar essa passagem. Caso
+seja necessário a compra de mais bilhetes, o cliente terá que realizar a operação mais vezes.  As
 máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante toda
 sua operação.
 
