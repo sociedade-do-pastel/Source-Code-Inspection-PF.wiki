@@ -68,13 +68,13 @@ sua operação.
 | 1. O Cliente solicita impressão do bilhete de transporte. |                                                              |
 |                                                           | 2. O Sistema verifica o saldo e emite o bilhete.             |
 |                                                           | 3. O Sistema debita o valor do bilhete no saldo atual        |
-|                                                           | 4. O sistema informa o saldo atual. Caso de Uso é encerrado. |
+|                                                           | 4. O Sistema informa o saldo atual. Caso de Uso é encerrado. |
 
 **Fluxo de Exceção 1: 2a. O saldo é insuficiente para emissão do bilhete.**
 | **Ações do Ator** |               **Ações do Sistema**              |
 |:-----------------:|:-----------------------------------------------:|
 |                   | 1. O Sistema informa que o saldo é insuficiente |
-|                   | 2. Volta ao passo 3 do Fluxo Principal.         |
+|                   | 2. Volta ao passo 4 do Fluxo Principal.         |
 
 #### CSU03 - Solicitar troco
 | **Identificador**      | CSU03                                                                            |
@@ -96,3 +96,9 @@ sua operação.
 |                                                               | 2. O Sistema verifica o saldo e devolve a quantidade do saldo em notas de papel-moeda. |
 |                                                               | 3. O Sistema zera o valor do saldo.                                                   |
 |                                                               | 3. O sistema informa o saldo atual. Caso de Uso é encerrado.                          |
+
+**Fluxo de Exceção 1: 2a. O sistema não possui notas de papel-moeda suficientes para emitir o troco**
+|                       **Ações do Ator**                       |                                  **Ações do Sistema**                                 |
+|:-------------------------------------------------------------:|:-------------------------------------------------------------------------------------:|
+|  | 1. O Sistema informa que não possui a quantidade de papel-moeda suficiente para emitir o troco.                                                                                       |
+|                                                               | 2. Volta ao passo 3 do fluxo principal.|
